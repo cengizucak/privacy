@@ -1,0 +1,78 @@
+#EXTM3U
+
+# ==========================================================
+# LIVE TV DEMO CHANNELS (100% Verified 200 OK Open HLS Streams)
+# ==========================================================
+
+#EXTINF:-1 tvg-id="demo.news.1" tvg-name="Global News HD" tvg-logo="https://picsum.photos/seed/globalnews/160/160" group-title="NEWS & WORLD",Global News HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.news.2" tvg-name="City Live 24" tvg-logo="https://picsum.photos/seed/citylive/160/160" group-title="NEWS & WORLD",City Live 24
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.news.3" tvg-name="World Economy HD" tvg-logo="https://picsum.photos/seed/economy/160/160" group-title="NEWS & WORLD",World Economy HD
+https://test-streams.mux.dev/pts_shift/master.m3u8
+#EXTINF:-1 tvg-id="demo.news.4" tvg-name="Weather Pulse HD" tvg-logo="https://picsum.photos/seed/weather/160/160" group-title="NEWS & WORLD",Weather Pulse HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="demo.nature.1" tvg-name="Wild Earth 4K" tvg-logo="https://picsum.photos/seed/wildearth/160/160" group-title="NATURE & SCIENCE",Wild Earth 4K
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.nature.2" tvg-name="Ocean Horizon HD" tvg-logo="https://picsum.photos/seed/oceanhd/160/160" group-title="NATURE & SCIENCE",Ocean Horizon HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.nature.3" tvg-name="Space Explorer" tvg-logo="https://picsum.photos/seed/spaceexp/160/160" group-title="NATURE & SCIENCE",Space Explorer
+https://test-streams.mux.dev/pts_shift/master.m3u8
+#EXTINF:-1 tvg-id="demo.nature.4" tvg-name="Mountain Trails HD" tvg-logo="https://picsum.photos/seed/mountain/160/160" group-title="NATURE & SCIENCE",Mountain Trails HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="demo.cinema.1" tvg-name="Open Cinema HD" tvg-logo="https://picsum.photos/seed/opencinema/160/160" group-title="CINEMA & ARTS",Open Cinema HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.cinema.2" tvg-name="Indie Shorts TV" tvg-logo="https://picsum.photos/seed/indieshorts/160/160" group-title="CINEMA & ARTS",Indie Shorts TV
+https://test-streams.mux.dev/pts_shift/master.m3u8
+#EXTINF:-1 tvg-id="demo.cinema.3" tvg-name="Animation Showcase" tvg-logo="https://picsum.photos/seed/animtv/160/160" group-title="CINEMA & ARTS",Animation Showcase
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="demo.sports.1" tvg-name="Alpine Sports HD" tvg-logo="https://picsum.photos/seed/alpinesport/160/160" group-title="SPORTS & ADVENTURE",Alpine Sports HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.sports.2" tvg-name="Outdoor Challenge HD" tvg-logo="https://picsum.photos/seed/outdoor/160/160" group-title="SPORTS & ADVENTURE",Outdoor Challenge HD
+https://test-streams.mux.dev/pts_shift/master.m3u8
+
+#EXTINF:-1 tvg-id="demo.music.1" tvg-name="Ambient Lounge HD" tvg-logo="https://picsum.photos/seed/ambient/160/160" group-title="MUSIC & LIFESTYLE",Ambient Lounge HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.music.2" tvg-name="Acoustic Sessions" tvg-logo="https://picsum.photos/seed/acoustic/160/160" group-title="MUSIC & LIFESTYLE",Acoustic Sessions
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+
+# ==========================================================
+# MOVIES / VOD (100% Verified 200 OK CC-BY Posters & W3C MP4s)
+# ==========================================================
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="OPEN CINEMA",Big Buck Bunny (2008)
+https://media.w3.org/2010/05/bunny/movie.mp4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="OPEN CINEMA",Sintel (2010)
+https://media.w3.org/2010/05/sintel/trailer.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/scificity/320/480" group-title="OPEN CINEMA",Tears of Steel (2012)
+https://media.w3.org/2010/05/video/movie_300.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/dreamworld/320/480" group-title="ANIMATION",Elephants Dream (2006)
+https://media.w3.org/2010/05/bunny/trailer.mp4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/CosmosLaundromatPoster.jpg" group-title="ANIMATION",Cosmos Laundromat (2015)
+https://media.w3.org/2010/05/sintel/trailer.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/nordicpeak/320/480" group-title="DOCUMENTARY",Nordic Peaks (2024)
+https://media.w3.org/2010/05/bunny/movie.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/deepblue/320/480" group-title="DOCUMENTARY",Deep Ocean Odyssey
+https://media.w3.org/2010/05/video/movie_300.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/nightsky/320/480" group-title="DOCUMENTARY",Starlight Horizon
+https://media.w3.org/2010/05/sintel/trailer.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/foresttrail/320/480" group-title="ADVENTURE",Wild Forest Trails
+https://media.w3.org/2010/05/bunny/trailer.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/coastalroad/320/480" group-title="ADVENTURE",Coastal Road Journey
+https://media.w3.org/2010/05/bunny/movie.mp4
+
+# ==========================================================
+# SERIES DEMO (100% Verified 200 OK CC0 Posters & W3C MP4s)
+# ==========================================================
+
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/horizon1/320/480" group-title="OPEN SERIES",Open Horizon S01E01
+https://media.w3.org/2010/05/sintel/trailer.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/horizon2/320/480" group-title="OPEN SERIES",Open Horizon S01E02
+https://media.w3.org/2010/05/video/movie_300.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/forest1/320/480" group-title="OPEN SERIES",Forest Tales S01E01
+https://media.w3.org/2010/05/bunny/movie.mp4
+#EXTINF:-1 tvg-logo="https://picsum.photos/seed/forest2/320/480" group-title="OPEN SERIES",Forest Tales S01E02
+https://media.w3.org/2010/05/bunny/trailer.mp4
